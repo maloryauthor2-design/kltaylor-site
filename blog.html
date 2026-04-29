@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog — K.L. Taylor</title>
+    <meta name="description" content="Blog posts by K.L. Taylor — writing updates, behind-the-scenes, and thoughts on romance, thrillers, and the craft of storytelling.">
+
+    <link rel="canonical" href="https://kltaylorauthor.com/blog.html">
+    <meta property="og:title" content="Blog — K.L. Taylor">
+    <meta property="og:description" content="Writing updates, behind-the-scenes, and thoughts on the craft of storytelling.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kltaylorauthor.com/blog.html">
+    <meta property="og:image" content="https://kltaylorauthor.com/author-photo.jpg">
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+        <div class="nav-inner">
+            <a href="/" class="nav-logo">K.L. <span>Taylor</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="/">Home</a></li>
+                <li><a href="stories.html">Stories</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+                <li><a href="https://kltaylorauthor.substack.com/subscribe" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.8rem;" target="_blank" rel="noopener">Subscribe</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <p class="section-subtitle" style="color: var(--gold);">From the Desk</p>
+            <h1>Blog</h1>
+            <p>Writing updates, behind-the-scenes, and thoughts on the craft.</p>
+        </div>
+    </header>
+
+    <!-- Blog Content -->
+    <section class="blog-page">
+        <div class="container">
+            <div class="blog-empty fade-up">
+                <i class="fas fa-feather-pointed" style="font-size: 2.5rem; color: var(--gold); margin-bottom: 20px;"></i>
+                <h2>Read on Substack</h2>
+                <p>Writing updates, behind-the-scenes peeks, and the occasional rant about whatever I'm reading. Subscribe and get a free story delivered to your inbox.</p>
+                <a href="https://kltaylorauthor.substack.com" class="btn btn-primary" target="_blank" rel="noopener">Visit My Substack</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div>
+                    <p class="footer-brand">K.L. <span>Taylor</span></p>
+                    <p class="footer-tagline">Messy heroines and the monsters who love them.</p>
+                </div>
+                <ul class="footer-nav">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="stories.html">Stories</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 K.L. Taylor. All rights reserved. Fuelled by tea and spite.</p>
+                <div class="footer-social">
+                    <a href="https://www.amazon.com/author/kltaylorauthor" target="_blank" rel="noopener" aria-label="Amazon"><i class="fab fa-amazon"></i></a>
+                    <a href="https://www.instagram.com/k.ltaylor" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/share/18hviP8gfk/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    const toggle = document.getElementById('navToggle');
+    const links = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+        links.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', links.classList.contains('open'));
+    });
+    window.addEventListener('scroll', () => {
+        document.querySelector('.nav').classList.toggle('scrolled', window.scrollY > 20);
+    });
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+    </script>
+
+</body>
+</html>
